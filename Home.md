@@ -1,0 +1,2 @@
+It is a supervised machine learning algorithm based on Bayes' theorem that is used to solve classification problems by adopting a probabilistic approach.
+To implement the model is based on raw data extracted directly from a mail server, using the Spark model of Machine Learning.
